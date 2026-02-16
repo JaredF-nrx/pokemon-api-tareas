@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Equipo Pokémon</title>
+    <style>
+        body { 
+            font-family: Arial; 
+            padding: 20px; 
+            background: #000000;
+            color: white;
+            text-align: center;
+        }
+        input, button { 
+            padding: 10px; 
+            margin: 5px;
+            font-size: 16px;
+        }
+        .pokemon { 
+            background: white;
+            color: black;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 10px;
+        }
+        img { width: 80px; }
+    </style>
+</head>
+<body>
+    <h1> Mi Equipo Pokémon</h1>
+    
+    <input type="text" id="buscar" placeholder="Escribe el nombre (ej: pikachu)">
+    <button onclick="agregarPokemon()">Agregar</button>
+    <button onclick="pokemonRandom()">Aleatorio</button>
+    
+    <div id="lista"></div>
+    
+    <script src="pokemon.js"></script>
+</body>
+</html>
